@@ -19,7 +19,7 @@ gem "pundit", "~> 2.5"
 gem "blueprinter", "~> 1.1"
 
 # Inertia.js for React integration
-gem "inertia_rails", "~> 3.6"
+gem "inertia_rails", "~> 3.15"
 
 # Vite for asset bundling
 gem "vite_rails", "~> 3.0"
